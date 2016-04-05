@@ -16,25 +16,16 @@ Second | s
 ####2. Imperial System
 We dont use localizable units for Imperial system, US units use localizable units to difference gal GB from gal US.
 
-Unit | Symbol
------|-------
-Length | in (Inch)
- | ft (Foot)
- | yd (Yard)
- | mi (Mile)
-Mass | grain (Grain)
- | drachm (Drachm)
- | oz (Ounce)
- | lb (pound)
- | st (stone)
- | quarter (Quarter)
- | cwt (HundredWeight)
- | t (Ton)
-Volume | fl oz (Fluid ounce)
- | gill (Gill)
- | pt (Pint)
- | qt (Quart)
- | gal (Gallon)
+Unit | Symbol | Unit | Symbol | Unit | Symbol
+-----|--------|------|--------|------|-------
+Length | in (Inch) | Mass | grain (Grain) | Volume | fl oz (Fluid ounce)
+ | ft (Foot) |  | drachm (Drachm) | | gill (Gill)
+ | yd (Yard) | | oz (Ounce) | | pt (Pint)
+ | mi (Mile) | | lb (pound) | | qt (Quart)
+ | | | st (stone) | | gal (Gallon)
+ | | | quarter (Quarter)
+ | | | cwt (HundredWeight)
+ | | | t (Ton)
 
 ####3. CGS System
 Unit | Symbol
