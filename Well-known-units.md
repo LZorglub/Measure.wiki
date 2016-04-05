@@ -13,6 +13,8 @@ Mole | mol
 Second | s
 
 ####Imperial System
+We dont use localizable units for Imperial system, US units use localizable units to difference gal GB from gal US.
+
 Unit | Symbol
 -----|-------
 Length | in (Inch)
@@ -35,8 +37,19 @@ Volume | fl oz (Fluid ounce)
 
 ####CGS System
 Unit | Symbol
--------------
+-----|-------
+Centimeter | cm
+Barye | Ba
+Centimeter per second | cm.s-1
+Dyne | dyn
+Erg | erg
+Gram | g
+Kayser | cm-1
+Poise | P
 
 ####US System
 Unit | Symbol
--------------
+-----|-------
+Volume | pt US (Pint)
+ | qt US (Quart)
+ | gal US (Gallon)
